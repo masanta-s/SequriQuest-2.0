@@ -1,0 +1,1 @@
+We left the server room door unlocked for five minutes, and a wild visitor managed to 'contribute' to the codebase. They didn't steal any hardware, but they did leave a half-eaten banana on the console. Reverse Engineer this 'masterpiece' to save our company.
